@@ -131,9 +131,6 @@ This makes it easy to analyze later using Excel / Pandas.
 
 ## 📜 License
 
-[![WTFPL](https://upload.wikimedia.org/wikipedia/commons/0/0a/WTFPL_badge.png)](https://www.wtfpl.net/about/)
-
-
 DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
                    Version 2, December 2004
  
@@ -147,3 +144,5 @@ as the name is changed.
   TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
 
  0. You just DO WHAT THE FUCK YOU WANT TO.
+
+[![WTFPL](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/WTFPL_badge.svg/120px-WTFPL_badge.svg.png)](https://www.wtfpl.net/about/)
