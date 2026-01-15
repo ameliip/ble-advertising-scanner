@@ -1,0 +1,1 @@
+pyinstaller ble_gui_scanner.spec --clean

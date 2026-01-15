@@ -1,0 +1,80 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+
+# Packaging
+*.egg-info/
+dist/
+build/
+.eggs/
+wheels/
+pip-wheel-metadata/
+*.whl
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pytype/
+.pyre/
+
+# Logs
+*.log
+
+# -----------------------------
+# IDEs / Editors
+# -----------------------------
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# PyInstaller
+# -----------------------------
+*.spec
+
+# -----------------------------
+# App generated files
+# -----------------------------
+# Device notes / favorites persistence
+notes.json
+favorites.json
+
+# CSV logs (if enabled)
+*.csv
+
+# Optional runtime dumps / temp
+*.tmp
+*.bak
+
+# -----------------------------
+# Local configs
+# -----------------------------
+.env
+.env.*
+config.local.*
+settings.local.*
+
+# -----------------------------
+# OS specific
+# -----------------------------
+Desktop.ini
